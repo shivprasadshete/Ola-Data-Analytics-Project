@@ -1,64 +1,63 @@
-# 🚖 Ola Data Analytics Project
+🚖 OLA Ride Analytics Dashboard | Power BI
+An interactive Power BI dashboard built to analyze OLA ride-booking
+data and present insights into ride performance, vehicle categories,
+revenue, cancellations, and customer/driver ratings.
 
-## 📌 Project Overview
+Project type: Data Analytics & Business Intelligence
+Tool: Microsoft Power BI
+Dataset period shown in dashboard: July 2024
+📊 Dashboard Preview
+1. Executive Overview
+A high-level view of ride operations, booking outcomes, daily ride
+trends, hourly demand, and vehicle-wise ride distribution.
 
-This project analyzes Ola ride booking data to extract business insights related to revenue, cancellations, vehicle performance, and customer ratings.
+2. Vehicle Performance
+Compares vehicle categories using total rides, successful rides, success
+rate, cancellation rate, and booking value.
 
-## 🛠 Tools & Technologies
+3. Revenue Analysis
+Explores revenue from completed rides, average booking value, total
+distance, pickup/drop locations, vehicle-wise revenue, payment methods,
+and revenue trends.
 
-* Python (Pandas, NumPy)
-* SQL (MySQL)
-* Power BI (Dashboard & Visualization)
+4. Cancellation Analysis
+Examines cancellation volume and rate, driver cancellation rate, success
+rate, booking outcomes, cancellation reasons, incomplete rides, and
+cancellation patterns by hour and vehicle type.
 
-## 📊 Key Analysis
+5. Ratings Analysis
+Reviews average driver and customer ratings, rides rated 4+, ratings by
+vehicle type, payment method, and hour.
 
-* Total Rides: 103K+
-* Total Revenue: ₹57M+
-* Cancellation Rate: 10%
-* Success Rate Analysis
-* Vehicle-wise Performance
-* Pickup & Drop Location Insights
-* Rating Analysis (Driver vs Customer)
+🔍 Key Dashboard Metrics
+The Executive Overview currently displays:
 
-## 🔍 Key Insights
+  Metric                           Dashboard Value
+  Total Rides                               103.0K
+Success Rate                              62.09%
+Revenue from Completed Rides             ₹35.08M
+Average Booking Value                       ₹549
+Cancellation Rate                         37.91%
 
-* Majority rides are successful (~60%+)
-* Certain locations have higher cancellations
-* Prime Sedan & eBike generate higher revenue
-* High-value rides contribute significantly to total revenue
+Other pages provide additional metrics and breakdowns, including total
+cancellations, driver cancellation rate, total distance, top pickup/drop
+locations, and rating indicators.
 
-## 📁 Project Workflow
+Values shown above are the figures displayed in the supplied dashboard
+screenshots. They may change when report filters are applied.
+🧭 Report Filters
+The report pages include interactive slicers for: - Vehicle Type -
+Payment Method - Day of Week
 
-1. Data Cleaning using Python
-2. Data Analysis using SQL
-3. Dashboard Creation using Power BI
-
-## 📸 Dashboard Preview
-
-### Overall Dashboard
-
-![Overall](screenshots/overall.png)
-
-### Vehicle Analysis
-
-![Vehicle](screenshots/vehicle.png)
-
-### Revenue Analysis
-
-![Revenue](screenshots/revenue.png)
-
-### Cancellation Analysis
-
-![Cancellation](screenshots/cancellation.png)
-
-### Ratings Analysis
-
-![Ratings](screenshots/ratings.png)
-
-## 🚀 Conclusion
-
-This project demonstrates end-to-end data analytics workflow from raw data to business insights and dashboard reporting.
-
----
+Use the slicers to explore how the metrics and visuals change across
+selections.
+🛠️ Tools & Skills
+- Microsoft Power BI
+- Power Query
+- DAX (Data Analysis Expressions)
+- Data Cleaning and Transformation
+- Data Visualization
+- KPI Reporting
+- Interactive Dashboard Design
 
 👨‍💻 Created by Shiv
